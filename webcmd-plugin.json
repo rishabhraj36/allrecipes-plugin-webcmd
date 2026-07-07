@@ -1,0 +1,6 @@
+{
+  "name": "allrecipes",
+  "version": "0.1.0",
+  "description": "Allrecipes recipe extraction commands for Webcmd",
+  "webcmd": ">=0.2.0"
+}
